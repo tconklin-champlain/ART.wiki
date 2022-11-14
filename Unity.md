@@ -12,3 +12,7 @@ What is a 3D model?
 A Model cannot be rendered without a _material_. Materials are (wrappers?) which contain a shader and the value for its properties. So different materials can share the same shader, feeding it with different data.
 
 ## Anatomy of a shader
+
+Unity has two different types of shaders
+* Surface
+* Fragment and Vertex
