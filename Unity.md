@@ -14,5 +14,8 @@ A Model cannot be rendered without a _material_. Materials are (wrappers?) which
 ## Anatomy of a shader
 
 Unity has two different types of shaders
-* Surface
-* Fragment and Vertex
+* [Surface](https://docs.unity3d.com/Manual/SL-SurfaceShaders.html)
+* [Fragment and Vertex](https://docs.unity3d.com/Manual/SL-ShaderPrograms.html)
+    * fixed function shaders ( now obsolete) 
+
+You can now have multiple [SubShader](https://docs.unity3d.com/Manual/SL-SubShader.html) sections. 
