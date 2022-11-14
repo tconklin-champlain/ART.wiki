@@ -21,3 +21,6 @@ Unity has two different types of shaders
 You can now have multiple [SubShader](https://docs.unity3d.com/Manual/SL-SubShader.html) sections. "They contain the actual instructions for the GPU. Unity3D will try to execute them in order, until it finds one that is compatible with your graphics card."
 
 ## The properties
+
+* Equal to `public` fields in C# script
+* Materials are _assets_ so changes made while game is running in editor are permanent
