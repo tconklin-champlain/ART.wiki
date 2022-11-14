@@ -1,4 +1,4 @@
-## Shaders in Unity3D 
+## [Shaders in Unity3D](https://www.alanzucconi.com/2015/06/10/a-gentle-introduction-to-shaders-in-unity3d/) 
 ### Rendering Workflow in Unity3D:
 ![unity3dflow](https://www.alanzucconi.com/wp-content/uploads/2015/06/shader-theory.png)
 
@@ -10,3 +10,5 @@ What is a 3D model?
     * coordinates to map texture onto (called **UV data**)
 
 A Model cannot be rendered without a _material_. Materials are (wrappers?) which contain a shader and the value for its properties. So different materials can share the same shader, feeding it with different data.
+
+## Anatomy of a shader
