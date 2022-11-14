@@ -18,4 +18,6 @@ Unity has two different types of shaders
 * [Fragment and Vertex](https://docs.unity3d.com/Manual/SL-ShaderPrograms.html)
     * fixed function shaders ( now obsolete) 
 
-You can now have multiple [SubShader](https://docs.unity3d.com/Manual/SL-SubShader.html) sections. 
+You can now have multiple [SubShader](https://docs.unity3d.com/Manual/SL-SubShader.html) sections. "They contain the actual instructions for the GPU. Unity3D will try to execute them in order, until it finds one that is compatible with your graphics card."
+
+## The properties
