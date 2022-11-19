@@ -1,7 +1,7 @@
 ## Content Creation Pipeline
 * Version Control
 ## Fields to Study
-* Shaders & 3D
+* GLSL Shaders & 3D
 * Rigging & Animation
 * PYTHON & C++
 ## Build a Portfolio
