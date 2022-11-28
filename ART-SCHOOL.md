@@ -25,8 +25,6 @@
 
 _Think of the rubber pointing example! 💡_
 
----
-
 ## B . F . A . S . T
 
 * **B**elieve - You have to believe you can do it
