@@ -34,3 +34,6 @@ _Think of the rubber pointing example! 💡_
 * **A**ctive - An active learner, you get back what you put in
 * **S**tate - Remember that when your bored you learn nothing
 * **T**each - Learn as if you had to teach something!
+
+---
+
