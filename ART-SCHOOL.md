@@ -27,7 +27,7 @@ _Think of the rubber pointing example! 💡_
 
 ---
 
-B . F . A . S . T
+## B . F . A . S . T
 
 * **B**elieve - You have to believe you can do it
 * **F**orget - A blank canvas is the best way to learn
