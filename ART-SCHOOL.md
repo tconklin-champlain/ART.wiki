@@ -1,0 +1,36 @@
+## Enhanced Learning
+
+
+### 4 Levels of skill
+* Unconscious Incompetence
+* Consious Incompetence
+* Conscious Competence
+* Unconscious Competence
+
+### 2 Largest Factors Holding you back
+1. Fear of failure
+1. Different Expectations
+
+
+> **ANY Adult can learn as well ,and most of the time, even better in harder subjects then children do.**
+
+
+### How to store memories long term
+* Information
+* Emotion
+
+> **We are emotional creatures, we are not computers.** The stronger the emotion the better
+
+## ***ALL LEARNING IS STATE DEPENDENT***
+
+_Think of the rubber pointing example! 💡_
+
+---
+
+B . F . A . S . T
+
+* **B**elieve - You have to believe you can do it
+* **F**orget - A blank canvas is the best way to learn
+* **A**ctive - An active learner, you get back what you put in
+* **S**tate - Remember that when your bored you learn nothing
+* **T**each - Learn as if you had to teach something!
