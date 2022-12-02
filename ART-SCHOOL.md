@@ -56,3 +56,5 @@ These are the main 3 pieces of a skeleton model, they are simple and should be n
 
 The next main part of the skeleton, those being the Shoulder, elbow, wrist, and for the legs, hip, knee, ankle
 
+### Proportions
+
