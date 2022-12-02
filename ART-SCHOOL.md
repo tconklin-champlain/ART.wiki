@@ -70,3 +70,5 @@ The shorter it is, the more you focus on the pose, beyond that you still have to
 
 To start do not go over 2 minutes.
  > 💡 Always draw limbs closest to the camera FIRST then you can compare to place the other
+
+Also do not ctrl + z or erase any mistakes this is to build confidence over time and help build the muscle memory
