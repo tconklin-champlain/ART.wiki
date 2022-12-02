@@ -48,4 +48,11 @@ Do
 
 > 💡 This does **NOT** have to be perfect
 
+### Head, Ribcage, Pelvis
+
+These are the main 3 pieces of a skeleton model, they are simple and should be noticed within 10-15 seconds
+
+### Joints
+
+The next main part of the skeleton, those being the Shoulder, elbow, wrist, and for the legs, hip, knee, ankle
 
