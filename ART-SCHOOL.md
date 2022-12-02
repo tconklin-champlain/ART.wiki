@@ -101,4 +101,5 @@ The horizon line changes with the angle it is perceived. Lower to the ground you
 How to find horizon line in the frame you use convergence lines.
 
 What's a convergence line? **A point where multiple lines meet to a vanishing point.
- 
+* There always will be one vanishing point on the horizon.
+* Vanishing points are always parallels to each other otherwise you get fisheye or an isometric effect.
