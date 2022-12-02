@@ -94,3 +94,11 @@ This is the most important point of reference when it comes to perspective.
 
 >💡 There is a visable horizon line when sky meets a land mass or object but the **true** horizon line is always at **sea level**
 
+The horizon line changes with the angle it is perceived. Lower to the ground you move your head up causing the horizon to seem lower and vice versa.
+
+### Vanishing points & Convergence Lines 
+
+How to find horizon line in the frame you use convergence lines.
+
+What's a convergence line? **A point where multiple lines meet to a vanishing point.
+ 
