@@ -67,6 +67,7 @@ Landmarks:
 * Knees
 * Feet
 ![proportions](https://cdn.discordapp.com/attachments/578082700825591811/1048065127204802652/image.png)
+![p](https://cdn.discordapp.com/attachments/757017339278393486/1048322725422317638/Male-Female_Proportions_2.jpg)
 
 ### Gesture Drawing
 
