@@ -58,3 +58,13 @@ The next main part of the skeleton, those being the Shoulder, elbow, wrist, and 
 
 ### Proportions
 ![proportions](https://cdn.discordapp.com/attachments/578082700825591811/1048065127204802652/image.png)
+
+### Gesture Drawing
+
+1. 30sec-1m A stick figure 
+1. >1m More realism with volume maybe eyes or detail
+1. >5min Detail mode, anything past this is details like shadows, face expression, shading
+
+The shorter it is, the more you focus on the pose, beyond that you still have to but now you can introduce detail and human proportions, and with the even longer one you can focus on anatomy and shading. 
+
+To start do not go over 2 minutes.
