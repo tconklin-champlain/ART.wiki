@@ -81,3 +81,13 @@ To start do not go over 2 minutes.
  > 💡 Always draw limbs closest to the camera FIRST then you can compare to place the other
 
 Also do not ctrl + z or erase any mistakes this is to build confidence over time and help build the muscle memory
+
+## Perspective
+
+The ability to position objects in space within relation to others and have it be believable. Creates depth and an illusion of 3d on a 2d plane.
+
+### Horizon line
+
+This is the most important point of reference when it comes to perspective.
+
+*Where the sky meets the land or sea*
