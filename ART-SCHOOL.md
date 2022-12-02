@@ -35,3 +35,17 @@ _Think of the rubber pointing example! 💡_
 
 ---
 
+## Nude Figure Drawing
+
+Line of action - From nape of neck to end of tailbone, helps guide the artist and determine amount of dynamism the model will have
+
+Do not
+* Draw an S curve
+Do
+* Follow direction of the torso
+* Start at base of neck and skull, and end at tailbone
+* Can have more then one depending on the pose
+
+> 💡 This does **NOT** have to be perfect
+
+
