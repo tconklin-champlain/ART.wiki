@@ -41,6 +41,7 @@ Line of action - From nape of neck to end of tailbone, helps guide the artist an
 
 Do not
 * Draw an S curve
+
 Do
 * Follow direction of the torso
 * Start at base of neck and skull, and end at tailbone
