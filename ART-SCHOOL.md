@@ -90,4 +90,4 @@ The ability to position objects in space within relation to others and have it b
 
 This is the most important point of reference when it comes to perspective.
 
-*Where the sky meets the land or sea*
+**Definition:** *Where the sky meets the land or sea*
