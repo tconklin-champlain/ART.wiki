@@ -68,3 +68,4 @@ The next main part of the skeleton, those being the Shoulder, elbow, wrist, and 
 The shorter it is, the more you focus on the pose, beyond that you still have to but now you can introduce detail and human proportions, and with the even longer one you can focus on anatomy and shading. 
 
 To start do not go over 2 minutes.
+ > 💡 Always draw limbs closest to the camera FIRST then you can compare to place the other
