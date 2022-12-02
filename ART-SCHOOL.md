@@ -90,4 +90,7 @@ The ability to position objects in space within relation to others and have it b
 
 This is the most important point of reference when it comes to perspective.
 
-**Definition:** *Where the sky meets the land or sea*
+**Definition:** *Where the sky meets the sea*
+
+>💡 There is a visable horizon line when sky meets a land mass or object but the **true** horizon line is always at **sea level**
+
