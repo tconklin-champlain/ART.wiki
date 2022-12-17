@@ -104,4 +104,7 @@ What's a convergence line? **A point where multiple lines meet to a vanishing po
 * There always will be one vanishing point on the horizon.
 * Vanishing points are always parallels to each other otherwise you get fisheye or an isometric effect.
 
-### One point perspective
+### One point perspective examples
+![opp](http://isfdn.org/core/files/isfdn/uploads/images/4_LinearPerspective_OnePointPerspective_img16.jpg)
+![opp1](https://cdn.discordapp.com/attachments/578082700825591811/1053792535757209651/Perspective_Assignment_Delete_All.jpg)
+![opp2](https://cdn.discordapp.com/attachments/757017339278393486/1053790360507252846/image.png)
