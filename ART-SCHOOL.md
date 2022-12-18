@@ -34,6 +34,21 @@ _Think of the rubber pointing example! 💡_
 * **T**each - Learn as if you had to teach something!
 
 ---
+## Layers:
+
+### **Raster vs Vector**
+
+* Raster image is based on pixels, a set number of pixels for the image itself
+* A vector is using a mathematical path not pixels which allows the image to retain detail no matter how zoomed.
+
+### Gradient Maps:
+
+* These are used to see the values in a file from dark to bright and you can edit them to help bring color to black and white media.
+ 
+### Blending Modes:
+
+* A bunch of different options to create different visual effects on a work.
+* Overlay and Multiply help a lot
 
 ## Nude Figure Drawing
 
@@ -108,3 +123,4 @@ What's a convergence line? **A point where multiple lines meet to a vanishing po
 ![opp](http://isfdn.org/core/files/isfdn/uploads/images/4_LinearPerspective_OnePointPerspective_img16.jpg)
 ![opp1](https://cdn.discordapp.com/attachments/578082700825591811/1053792535757209651/Perspective_Assignment_Delete_All.jpg)
 ![opp2](https://cdn.discordapp.com/attachments/757017339278393486/1053790360507252846/image.png)
+
