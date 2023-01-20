@@ -137,3 +137,13 @@ What's a convergence line? **A point where multiple lines meet to a vanishing po
 > Very simmilar to Bobafetts mask
 ![bobi](https://media4.giphy.com/media/l0HUhmhLMitxCifsc/giphy.gif?cid=ecf05e47tv4q0ol4s7o2hzksluwzqz2i07b9c2tf3z53t3jh&rid=giphy.gif&ct=g)
 
+### Landmarks on face
+
+- Top of Head
+1. Hairline
+2. Eyebrow
+3. Bottom Eye Socket
+4. Nose
+5. Mouth
+6. Top of chin
+- Bottom of Chin
