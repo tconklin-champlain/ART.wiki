@@ -133,7 +133,7 @@ What's a convergence line? **A point where multiple lines meet to a vanishing po
 3. Draw a line from the center of ellipse down and copy line to get the jaw line
 4. Draw a curved line from center of ellipse down to chin
 
+![Part 1](https://cdn.discordapp.com/attachments/578082700825591811/1066119997535035472/image.png)
 > Very simmilar to Bobafetts mask
 ![bobi](https://media4.giphy.com/media/l0HUhmhLMitxCifsc/giphy.gif?cid=ecf05e47tv4q0ol4s7o2hzksluwzqz2i07b9c2tf3z53t3jh&rid=giphy.gif&ct=g)
 
-![Part 1](https://cdn.discordapp.com/attachments/578082700825591811/1066119997535035472/image.png)
