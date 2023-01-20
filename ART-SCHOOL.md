@@ -132,4 +132,4 @@ What's a convergence line? **A point where multiple lines meet to a vanishing po
 2. Draw a line in the elipse to determine the direction the head is tilting
 3. Draw a line from the center of elipse down and copy line to get the jaw line
 
-![Part 1](https://cdn.discordapp.com/attachments/578082700825591811/1066115695529705502/image.png)
+![Part 1](https://cdn.discordapp.com/attachments/578082700825591811/1066119997535035472/image.png)
