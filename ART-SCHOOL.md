@@ -124,3 +124,12 @@ What's a convergence line? **A point where multiple lines meet to a vanishing po
 ![opp1](https://cdn.discordapp.com/attachments/578082700825591811/1053792535757209651/Perspective_Assignment_Delete_All.jpg)
 ![opp2](https://cdn.discordapp.com/attachments/757017339278393486/1053790360507252846/image.png)
 
+## Anatomy 1
+
+### Anatomy of the head
+
+1. Draw a circle with an elipse cutting in to show the base of the skull and the direction they are facing
+2. Draw a line in the elipse to determine the direction the head is tilting
+3. Draw a line from the center of elipse down and copy line to get the jaw line
+
+![Part 1](https://cdn.discordapp.com/attachments/578082700825591811/1066115695529705502/image.png)
