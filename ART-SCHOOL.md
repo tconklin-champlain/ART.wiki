@@ -147,3 +147,4 @@ What's a convergence line? **A point where multiple lines meet to a vanishing po
 5. Mouth
 6. Top of chin
 - Bottom of Chin
+![landmarks](https://cdn.discordapp.com/attachments/578082700825591811/1066127223301611521/image.png)
