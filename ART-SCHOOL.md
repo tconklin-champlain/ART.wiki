@@ -155,3 +155,6 @@ What's a convergence line? **A point where multiple lines meet to a vanishing po
 ### Time for noses!
 > Nah bro fuck noses me and my homies hate em!
 ![](https://imgs.search.brave.com/CCv-bulYRKwsOl0NU4u0lWq6OQ28fYtNSRSrVMKk-uI/rs:fit:244:172:1/g:ce/aHR0cHM6Ly9tZWRp/YTEudGVub3IuY29t/L2ltYWdlcy9hYzIy/YmMzNzkwYmZmMjFj/MzgwODZlYzFmMGVh/ZGVlYi90ZW5vci5n/aWY_aXRlbWlkPTEz/OTk0MTI0.gif)
+
+![](https://cdn.discordapp.com/attachments/757017339278393486/1074800485321674902/image.png)
+
